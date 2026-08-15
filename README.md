@@ -1,4 +1,4 @@
-@'
+
 # Dalili AI — Smart Addressing and Delivery in Palestine
 
 Dalili AI is an Arabic-first, multilingual-aware prototype that converts unstructured Palestinian descriptive addresses into probable geographic locations and recommends delivery routes while considering potential road obstacles.
