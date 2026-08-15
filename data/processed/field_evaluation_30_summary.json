@@ -1,0 +1,21 @@
+{
+  "descriptions": 30,
+  "unique_destinations": 10,
+  "top1_within_100m_rate": 0.1,
+  "top3_within_100m_rate": 0.1667,
+  "top1_within_300m_rate": 0.2,
+  "top3_within_300m_rate": 0.3333,
+  "median_top1_error_m": 3626.0,
+  "actions": {
+    "request_pin": 23,
+    "show_top_3": 7
+  },
+  "digital_resolution": {
+    "request_pin": 25,
+    "direct": 3,
+    "one_digital_choice": 2
+  },
+  "digitally_resolvable_within_top3_100m_rate": 0.1667,
+  "over_90_required_successes_out_of_30": 28,
+  "warning": "GPS field-style benchmark; verify provenance. It does not measure call/time reduction."
+}

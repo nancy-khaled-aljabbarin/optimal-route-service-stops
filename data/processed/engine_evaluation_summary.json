@@ -1,0 +1,219 @@
+{
+  "important_note": "Synthetic results are not field-measured operational accuracy.",
+  "all": {
+    "rows": 800,
+    "eligible_rows": 680,
+    "guardrail_rows": 120,
+    "top_1_accuracy": 0.9059,
+    "top_3_accuracy": 0.9691,
+    "median_distance_error_m": 0.0,
+    "p90_distance_error_m": 0.0,
+    "within_100m_rate": 0.9426,
+    "within_300m_rate": 0.9529,
+    "guardrail_safe_rate": 0.95,
+    "mean_latency_ms": 55.7,
+    "actions": {
+      "resolve": 418,
+      "show_top_3": 324,
+      "request_pin": 58
+    }
+  },
+  "train": {
+    "rows": 560,
+    "eligible_rows": 475,
+    "guardrail_rows": 85,
+    "top_1_accuracy": 0.9095,
+    "top_3_accuracy": 0.9663,
+    "median_distance_error_m": 0.0,
+    "p90_distance_error_m": 0.0,
+    "within_100m_rate": 0.9389,
+    "within_300m_rate": 0.9474,
+    "guardrail_safe_rate": 0.9412,
+    "mean_latency_ms": 55.5,
+    "actions": {
+      "resolve": 288,
+      "show_top_3": 226,
+      "request_pin": 46
+    }
+  },
+  "validation": {
+    "rows": 120,
+    "eligible_rows": 96,
+    "guardrail_rows": 24,
+    "top_1_accuracy": 0.8646,
+    "top_3_accuracy": 0.9479,
+    "median_distance_error_m": 0.0,
+    "p90_distance_error_m": 130.6,
+    "within_100m_rate": 0.8958,
+    "within_300m_rate": 0.9271,
+    "guardrail_safe_rate": 0.9583,
+    "mean_latency_ms": 55.5,
+    "actions": {
+      "resolve": 63,
+      "show_top_3": 50,
+      "request_pin": 7
+    }
+  },
+  "test": {
+    "rows": 120,
+    "eligible_rows": 109,
+    "guardrail_rows": 11,
+    "top_1_accuracy": 0.9266,
+    "top_3_accuracy": 1.0,
+    "median_distance_error_m": 0.0,
+    "p90_distance_error_m": 0.0,
+    "within_100m_rate": 1.0,
+    "within_300m_rate": 1.0,
+    "guardrail_safe_rate": 1.0,
+    "mean_latency_ms": 56.9,
+    "actions": {
+      "resolve": 67,
+      "show_top_3": 48,
+      "request_pin": 5
+    }
+  },
+  "by_case": {
+    "alias_or_mixed_language": {
+      "rows": 40,
+      "eligible_rows": 40,
+      "guardrail_rows": 0,
+      "top_1_accuracy": 0.5,
+      "top_3_accuracy": 0.8,
+      "median_distance_error_m": 7.1,
+      "p90_distance_error_m": 172.7,
+      "within_100m_rate": 0.85,
+      "within_300m_rate": 0.95,
+      "guardrail_safe_rate": 0.0,
+      "mean_latency_ms": 51.1,
+      "actions": {
+        "show_top_3": 31,
+        "request_pin": 6,
+        "resolve": 3
+      }
+    },
+    "conflicting_locality": {
+      "rows": 40,
+      "eligible_rows": 0,
+      "guardrail_rows": 40,
+      "top_1_accuracy": 0.0,
+      "top_3_accuracy": 0.0,
+      "median_distance_error_m": null,
+      "p90_distance_error_m": null,
+      "within_100m_rate": 0.0,
+      "within_300m_rate": 0.0,
+      "guardrail_safe_rate": 0.85,
+      "mean_latency_ms": 49.5,
+      "actions": {
+        "show_top_3": 29,
+        "resolve": 6,
+        "request_pin": 5
+      }
+    },
+    "direct": {
+      "rows": 160,
+      "eligible_rows": 160,
+      "guardrail_rows": 0,
+      "top_1_accuracy": 0.9313,
+      "top_3_accuracy": 0.975,
+      "median_distance_error_m": 0.0,
+      "p90_distance_error_m": 0.0,
+      "within_100m_rate": 0.95,
+      "within_300m_rate": 0.95,
+      "guardrail_safe_rate": 0.0,
+      "mean_latency_ms": 57.7,
+      "actions": {
+        "resolve": 112,
+        "show_top_3": 46,
+        "request_pin": 2
+      }
+    },
+    "incomplete": {
+      "rows": 80,
+      "eligible_rows": 0,
+      "guardrail_rows": 80,
+      "top_1_accuracy": 0.0,
+      "top_3_accuracy": 0.0,
+      "median_distance_error_m": null,
+      "p90_distance_error_m": null,
+      "within_100m_rate": 0.0,
+      "within_300m_rate": 0.0,
+      "guardrail_safe_rate": 1.0,
+      "mean_latency_ms": 48.8,
+      "actions": {
+        "show_top_3": 44,
+        "request_pin": 36
+      }
+    },
+    "multi_landmark": {
+      "rows": 120,
+      "eligible_rows": 120,
+      "guardrail_rows": 0,
+      "top_1_accuracy": 0.9333,
+      "top_3_accuracy": 0.9833,
+      "median_distance_error_m": 0.0,
+      "p90_distance_error_m": 0.0,
+      "within_100m_rate": 0.9417,
+      "within_300m_rate": 0.9417,
+      "guardrail_safe_rate": 0.0,
+      "mean_latency_ms": 59.2,
+      "actions": {
+        "resolve": 81,
+        "show_top_3": 39
+      }
+    },
+    "palestinian_dialect": {
+      "rows": 160,
+      "eligible_rows": 160,
+      "guardrail_rows": 0,
+      "top_1_accuracy": 0.9187,
+      "top_3_accuracy": 0.9812,
+      "median_distance_error_m": 0.0,
+      "p90_distance_error_m": 0.0,
+      "within_100m_rate": 0.9437,
+      "within_300m_rate": 0.9563,
+      "guardrail_safe_rate": 0.0,
+      "mean_latency_ms": 58.6,
+      "actions": {
+        "resolve": 88,
+        "show_top_3": 68,
+        "request_pin": 4
+      }
+    },
+    "reordered": {
+      "rows": 80,
+      "eligible_rows": 80,
+      "guardrail_rows": 0,
+      "top_1_accuracy": 0.95,
+      "top_3_accuracy": 0.975,
+      "median_distance_error_m": 0.0,
+      "p90_distance_error_m": 0.0,
+      "within_100m_rate": 0.975,
+      "within_300m_rate": 0.975,
+      "guardrail_safe_rate": 0.0,
+      "mean_latency_ms": 50.0,
+      "actions": {
+        "resolve": 59,
+        "show_top_3": 20,
+        "request_pin": 1
+      }
+    },
+    "spelling_error": {
+      "rows": 120,
+      "eligible_rows": 120,
+      "guardrail_rows": 0,
+      "top_1_accuracy": 0.9333,
+      "top_3_accuracy": 0.9833,
+      "median_distance_error_m": 0.0,
+      "p90_distance_error_m": 0.0,
+      "within_100m_rate": 0.9417,
+      "within_300m_rate": 0.95,
+      "guardrail_safe_rate": 0.0,
+      "mean_latency_ms": 57.5,
+      "actions": {
+        "resolve": 69,
+        "show_top_3": 47,
+        "request_pin": 4
+      }
+    }
+  }
+}

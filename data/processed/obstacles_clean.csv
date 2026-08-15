@@ -1,0 +1,47 @@
+﻿obstacle_id,display_name,obstacle_type,access,lat,lon,source,reference_date,current_status,verification_status,selection_reason
+518738834,Bait El DCO Checkpoint,gate,,31.924038,35.2207456,OpenStreetMap|OCHA_reference,2025-12,unknown,cross_source_reviewed,name_signal
+2426563024,Beitunya Checkpoint,gate,no,31.8825155,35.1771137,OpenStreetMap|OCHA_reference,2025-12,unknown,cross_source_reviewed,name_signal|restricted_access
+10031232064,OSM obstacle 10031232064,block,,32.0047351,35.2545275,OpenStreetMap,,unknown,needs_review,barrier_type
+11806953427,OSM obstacle 11806953427,block,no,31.8906809,35.2682955,OpenStreetMap,,unknown,needs_review,barrier_type|restricted_access
+12215965191,OSM obstacle 12215965191,block,,31.9301955,35.0351883,OpenStreetMap,,unknown,needs_review,barrier_type
+1269618384,OSM obstacle 1269618384,block,,31.8330414,35.0217844,OpenStreetMap,,unknown,needs_review,barrier_type
+13006175325,OSM obstacle 13006175325,block,,31.9334831,35.2300691,OpenStreetMap,,unknown,needs_review,barrier_type
+4966515118,OSM obstacle 4966515118,block,no,31.9083288,35.2516481,OpenStreetMap,,unknown,needs_review,barrier_type|restricted_access
+5134664384,OSM obstacle 5134664384,block,no,31.9590343,35.3475021,OpenStreetMap,,unknown,needs_review,barrier_type|restricted_access
+8894826927,OSM obstacle 8894826927,block,,31.9487436,35.3393391,OpenStreetMap,,unknown,needs_review,barrier_type
+9280223866,OSM obstacle 9280223866,block,,31.893534,35.2720909,OpenStreetMap,,unknown,needs_review,barrier_type
+9430114027,OSM obstacle 9430114027,block,,31.8387365,35.0050043,OpenStreetMap,,unknown,needs_review,barrier_type
+432181775,اغلاق اسرائيلي,block,,32.0728084,35.2480368,OpenStreetMap,,unknown,needs_review,name_signal|barrier_type
+1960960265,OSM obstacle 1960960265,checkpoint,,31.8862668,35.1041547,OpenStreetMap,,unknown,needs_review,barrier_type
+10092638305,OSM obstacle 10092638305,gate,no,31.941284,35.0334408,OpenStreetMap,,unknown,needs_review,restricted_access
+11085991506,OSM obstacle 11085991506,gate,no,31.8782905,35.0427005,OpenStreetMap,,unknown,needs_review,restricted_access
+12000170058,OSM obstacle 12000170058,gate,no,32.017082,35.0703977,OpenStreetMap,,unknown,needs_review,restricted_access
+12000182165,OSM obstacle 12000182165,gate,no,32.0208519,35.0724733,OpenStreetMap,,unknown,needs_review,restricted_access
+12216007640,OSM obstacle 12216007640,gate,no,31.9313484,35.0341773,OpenStreetMap,,unknown,needs_review,restricted_access
+12804111423,OSM obstacle 12804111423,gate,no,31.9301496,35.3449243,OpenStreetMap,,unknown,needs_review,restricted_access
+13351913724,OSM obstacle 13351913724,gate,no,31.9369788,35.1318995,OpenStreetMap,,unknown,needs_review,restricted_access
+13732260062,OSM obstacle 13732260062,gate,no,31.8323954,34.9816526,OpenStreetMap,,unknown,needs_review,restricted_access
+13732260064,OSM obstacle 13732260064,gate,no,31.8323384,34.9816581,OpenStreetMap,,unknown,needs_review,restricted_access
+2819105693,OSM obstacle 2819105693,gate,no,31.8523336,35.0506115,OpenStreetMap,,unknown,needs_review,restricted_access
+2903260747,OSM obstacle 2903260747,gate,no,31.9341714,35.2215743,OpenStreetMap,,unknown,needs_review,restricted_access
+2966006370,OSM obstacle 2966006370,gate,no,31.8383384,34.9813737,OpenStreetMap,,unknown,needs_review,restricted_access
+4655138503,OSM obstacle 4655138503,gate,no,31.9501624,35.0018515,OpenStreetMap,,unknown,needs_review,restricted_access
+4834915326,OSM obstacle 4834915326,gate,permit,31.9967439,35.1830989,OpenStreetMap,,unknown,needs_review,restricted_access
+4966878316,OSM obstacle 4966878316,gate,no,32.0014653,35.1763164,OpenStreetMap,,unknown,needs_review,restricted_access
+4975861131,OSM obstacle 4975861131,gate,no,31.9979717,35.179368,OpenStreetMap,,unknown,needs_review,restricted_access
+4975861133,OSM obstacle 4975861133,gate,no,31.9987735,35.1808199,OpenStreetMap,,unknown,needs_review,restricted_access
+4975861134,OSM obstacle 4975861134,gate,no,31.9986499,35.1808521,OpenStreetMap,,unknown,needs_review,restricted_access
+4976028733,OSM obstacle 4976028733,gate,no,31.9347964,35.2214598,OpenStreetMap,,unknown,needs_review,restricted_access
+4976038241,OSM obstacle 4976038241,gate,no,31.9347412,35.2210767,OpenStreetMap,,unknown,needs_review,restricted_access
+5472792974,OSM obstacle 5472792974,gate,no,31.8395367,34.9890442,OpenStreetMap,,unknown,needs_review,restricted_access
+7013584900,OSM obstacle 7013584900,gate,no,32.0519863,35.0058821,OpenStreetMap,,unknown,needs_review,restricted_access
+7013585004,OSM obstacle 7013585004,gate,no,32.0499302,35.0048451,OpenStreetMap,,unknown,needs_review,restricted_access
+9038424031,israeli closed gate,gate,permit,32.0145851,35.1284881,OpenStreetMap,,unknown,needs_review,name_signal|restricted_access
+494639631,הגדר ההיקפית,gate,no,32.0026256,35.173951,OpenStreetMap,,unknown,needs_review,restricted_access
+432283456,بوابة اسرائيلية,gate,,31.9586413,35.2546309,OpenStreetMap,,unknown,needs_review,name_signal
+432288663,بوابة اسرائيلية,gate,,32.0136194,35.1289235,OpenStreetMap,,unknown,needs_review,name_signal
+493766868,جدار العازل,gate,,32.0400327,35.0068725,OpenStreetMap,,unknown,needs_review,name_signal
+11062406616,OSM obstacle 11062406616,lift_gate,permit,31.9366638,35.0357435,OpenStreetMap,,unknown,needs_review,restricted_access
+4241845223,OSM obstacle 4241845223,lift_gate,no,31.8690527,35.1418639,OpenStreetMap,,unknown,needs_review,restricted_access
+4241845428,OSM obstacle 4241845428,lift_gate,no,31.8690239,35.1417606,OpenStreetMap,,unknown,needs_review,restricted_access
+435110401,OSM obstacle 435110401,lift_gate,no,31.9137202,35.2480421,OpenStreetMap,,unknown,needs_review,restricted_access
